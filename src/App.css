@@ -1,0 +1,11 @@
+hr {
+  border: solid 1px rgba(214, 212, 212, 0.3);
+  width: 100%;
+  margin: 20px;
+}
+
+.hr-top {
+  position: absolute;
+}
+
+

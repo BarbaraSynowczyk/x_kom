@@ -1,0 +1,24 @@
+/* .emoji{
+    position: absolute;
+    right:30px;
+    top:15px;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    gap:6px
+  } */
+  
+  /* .emoji svg{
+    padding: 10px;
+    border-radius: 10px;
+  } */
+  
+  
+  /* .emoji:hover{
+    background-color: rgba(121, 121, 121, 0.103);
+    
+  } */
+  
+  /* .emoji svg:last-child{
+    padding: 8px;
+  } */
